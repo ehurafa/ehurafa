@@ -283,94 +283,95 @@
     <rect class="day" x="638" y="196" width="22" height="22" fill="#ebedf0"/>
     <rect class="day" x="664" y="40" width="22" height="22" fill="#ebedf0"/>
     <rect class="day" x="664" y="66" width="22" height="22" fill="#ebedf0"/>
+    <rect class="day" x="664" y="92" width="22" height="22" fill="#ebedf0"/>
     <rect class="day fire-red" x="66" y="92" width="22" height="22" fill="url(#fireGradientRed)"/>
     <rect class="day fire-white" x="66" y="118" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 77.0,113 L 80.96444927308607,122.4 L 77.33930661584307,126.8 L 76.15790486887565,131.2 L 72.72893471656747,135.6 L 77.0,145" style="animation-delay: 0.0981142793326455s;"/>
+    <path class="lightning" d="M 77.0,113 L 77.18325456797422,122.4 L 78.74399911625613,126.8 L 77.16716661888614,131.2 L 77.99653533725599,135.6 L 77.0,145" style="animation-delay: 1.9700743756872017s;"/>
     <rect class="day fire-white" x="66" y="144" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 77.0,139 L 77.1406006495232,148.4 L 73.1148868944179,152.8 L 73.57251684834026,157.2 L 73.90500321727106,161.6 L 77.0,171" style="animation-delay: 1.0799633854321669s;"/>
+    <path class="lightning" d="M 77.0,139 L 79.46254427574722,148.4 L 76.21538097385992,152.8 L 74.29551295324619,157.2 L 81.1910068731693,161.6 L 77.0,171" style="animation-delay: 0.279299193082049s;"/>
     <rect class="day fire-red" x="144" y="66" width="22" height="22" fill="url(#fireGradientRed)"/>
     <rect class="day fire-white" x="170" y="144" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 181.0,139 L 179.3055965633755,148.4 L 175.9472590368944,152.8 L 179.2977518786623,157.2 L 184.34627033332657,161.6 L 181.0,171" style="animation-delay: 1.773522406350766s;"/>
+    <path class="lightning" d="M 181.0,139 L 181.54572629726704,148.4 L 176.0008334872184,152.8 L 179.667664933155,157.2 L 178.56356800253215,161.6 L 181.0,171" style="animation-delay: 0.7015776668125964s;"/>
     <rect class="day fire-red" x="196" y="92" width="22" height="22" fill="url(#fireGradientRed)"/>
     <rect class="day fire-white" x="196" y="118" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 207.0,113 L 206.40511684807828,122.4 L 207.05773144899365,126.8 L 206.16843181413103,131.2 L 206.3224083043479,135.6 L 207.0,145" style="animation-delay: 1.8091261373212493s;"/>
+    <path class="lightning" d="M 207.0,113 L 207.11498297083887,122.4 L 203.63720255786842,126.8 L 207.01859149571806,131.2 L 208.5070108187726,135.6 L 207.0,145" style="animation-delay: 0.6860952269851572s;"/>
     <rect class="day fire-red" x="196" y="144" width="22" height="22" fill="url(#fireGradientRed)"/>
     <rect class="day fire-white" x="222" y="40" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 233.0,35 L 234.93644727527064,44.4 L 237.81400540398818,48.8 L 233.9691008287472,53.2 L 234.60688193404064,57.6 L 233.0,67" style="animation-delay: 1.3187124400855368s;"/>
+    <path class="lightning" d="M 233.0,35 L 235.64317010626564,44.4 L 238.60621096336098,48.8 L 236.98384259081806,53.2 L 234.32586730305752,57.6 L 233.0,67" style="animation-delay: 0.13592100730109347s;"/>
     <rect class="day fire-white" x="222" y="92" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 233.0,87 L 233.1934811886648,96.4 L 229.8226273599197,100.8 L 231.17868099686214,105.2 L 233.33561376202186,109.6 L 233.0,119" style="animation-delay: 0.013323519005656204s;"/>
+    <path class="lightning" d="M 233.0,87 L 231.01913942773578,96.4 L 229.56699426957837,100.8 L 229.2980601135286,105.2 L 230.2956603904997,109.6 L 233.0,119" style="animation-delay: 0.09900832564918494s;"/>
     <rect class="day fire-white" x="222" y="118" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 233.0,113 L 229.178962399073,122.4 L 228.26052742605663,126.8 L 230.17249811510123,131.2 L 234.15777631905496,135.6 L 233.0,145" style="animation-delay: 1.1919896743779335s;"/>
+    <path class="lightning" d="M 233.0,113 L 236.57746315311852,122.4 L 237.82808882714883,126.8 L 229.0468079827196,131.2 L 234.39510427297566,135.6 L 233.0,145" style="animation-delay: 1.456172182867942s;"/>
     <rect class="day fire-white" x="222" y="170" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 233.0,165 L 230.22937633129825,174.4 L 233.5341737624312,178.8 L 233.16452036538914,183.2 L 234.16166726076491,187.6 L 233.0,197" style="animation-delay: 1.5719165672949598s;"/>
+    <path class="lightning" d="M 233.0,165 L 236.10454406532438,174.4 L 236.11555613212087,178.8 L 233.5349000369414,183.2 L 235.1698510989666,187.6 L 233.0,197" style="animation-delay: 1.8310259735092893s;"/>
     <rect class="day fire-white" x="248" y="40" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 259.0,35 L 261.2023329151188,44.4 L 260.2891914136154,48.8 L 255.2163865042596,53.2 L 262.3874803870859,57.6 L 259.0,67" style="animation-delay: 1.349491944171136s;"/>
+    <path class="lightning" d="M 259.0,35 L 256.6252692779871,44.4 L 262.9830253217729,48.8 L 256.31768308052153,53.2 L 261.4973163763386,57.6 L 259.0,67" style="animation-delay: 0.45706255039641563s;"/>
     <rect class="day fire-white" x="248" y="66" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 259.0,61 L 256.2211175308348,70.4 L 260.38738512763155,74.8 L 262.9580335474045,79.2 L 263.34812160776676,83.6 L 259.0,93" style="animation-delay: 1.4052955207515359s;"/>
+    <path class="lightning" d="M 259.0,61 L 256.884520123565,70.4 L 257.1623214435527,74.8 L 261.3544090192429,79.2 L 259.10632774234125,83.6 L 259.0,93" style="animation-delay: 0.9996631821126267s;"/>
     <rect class="day fire-white" x="248" y="92" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 259.0,87 L 259.0488796583565,96.4 L 264.47153266385345,100.8 L 262.2962878009522,105.2 L 263.30101660709676,109.6 L 259.0,119" style="animation-delay: 0.18601939663968148s;"/>
+    <path class="lightning" d="M 259.0,87 L 255.79346853868452,96.4 L 258.22856917571244,100.8 L 259.58771222959695,105.2 L 259.5825890363226,109.6 L 259.0,119" style="animation-delay: 0.021446820177461134s;"/>
     <rect class="day fire-white" x="248" y="144" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 259.0,139 L 262.62810171404544,148.4 L 262.9910637376856,152.8 L 256.787089239338,157.2 L 256.83481778299915,161.6 L 259.0,171" style="animation-delay: 0.13466506623339503s;"/>
+    <path class="lightning" d="M 259.0,139 L 256.20542750995975,148.4 L 263.186583613466,152.8 L 262.8344049632928,157.2 L 257.56668350998575,161.6 L 259.0,171" style="animation-delay: 0.7357871089064971s;"/>
     <rect class="day fire-white" x="248" y="170" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 259.0,165 L 260.366060871551,174.4 L 261.70281830884414,178.8 L 256.9921969272519,183.2 L 256.7290232026552,187.6 L 259.0,197" style="animation-delay: 0.2748041847509981s;"/>
+    <path class="lightning" d="M 259.0,165 L 255.5333867798243,174.4 L 254.59836287647286,178.8 L 262.6623348107218,183.2 L 254.38398543946218,187.6 L 259.0,197" style="animation-delay: 1.2206734395356391s;"/>
     <rect class="day fire-white" x="248" y="196" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 259.0,191 L 256.11163507235767,200.4 L 261.69649183631486,204.8 L 258.33086356685004,209.2 L 261.6555997990851,213.6 L 259.0,223" style="animation-delay: 1.8687351370743637s;"/>
+    <path class="lightning" d="M 259.0,191 L 261.6598115326096,200.4 L 255.28486334435968,204.8 L 257.5265193535036,209.2 L 261.7802382201986,213.6 L 259.0,223" style="animation-delay: 1.2562274343044904s;"/>
     <rect class="day fire-white" x="274" y="66" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 285.0,61 L 286.0376602830803,70.4 L 287.2055970796556,74.8 L 284.73786910544777,79.2 L 285.223099072995,83.6 L 285.0,93" style="animation-delay: 1.2525268035552137s;"/>
+    <path class="lightning" d="M 285.0,61 L 284.2391308998592,70.4 L 284.95395207272986,74.8 L 282.38956535962774,79.2 L 287.1918565056999,83.6 L 285.0,93" style="animation-delay: 1.1347715523752264s;"/>
     <rect class="day fire-white" x="274" y="92" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 285.0,87 L 282.96543152310034,96.4 L 287.552635874997,100.8 L 283.32401552922596,105.2 L 287.3233051626573,109.6 L 285.0,119" style="animation-delay: 0.3946791112202581s;"/>
+    <path class="lightning" d="M 285.0,87 L 282.38190716199904,96.4 L 284.9951091427434,100.8 L 288.47464846401346,105.2 L 289.6633974312321,109.6 L 285.0,119" style="animation-delay: 1.7504039082314393s;"/>
     <rect class="day fire-white" x="274" y="118" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 285.0,113 L 285.2066600077375,122.4 L 279.1851999155918,126.8 L 285.21507548136196,131.2 L 287.23049926793254,135.6 L 285.0,145" style="animation-delay: 1.0090177929572308s;"/>
+    <path class="lightning" d="M 285.0,113 L 281.6363182634728,122.4 L 286.3424857455875,126.8 L 288.04249500472963,131.2 L 283.9122842758772,135.6 L 285.0,145" style="animation-delay: 0.07714425065689468s;"/>
     <rect class="day fire-white" x="274" y="144" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 285.0,139 L 285.21571880722223,148.4 L 282.0467749692743,152.8 L 281.41031145979605,157.2 L 288.99915975179147,161.6 L 285.0,171" style="animation-delay: 1.403617793816021s;"/>
+    <path class="lightning" d="M 285.0,139 L 282.0867788793271,148.4 L 290.5059834023018,152.8 L 281.01706012232444,157.2 L 285.76130686164026,161.6 L 285.0,171" style="animation-delay: 0.051429724955407874s;"/>
     <rect class="day fire-white" x="274" y="170" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 285.0,165 L 285.82946396368726,174.4 L 280.2843124483078,178.8 L 282.07117211905086,183.2 L 287.82407183501414,187.6 L 285.0,197" style="animation-delay: 0.5197494786853618s;"/>
+    <path class="lightning" d="M 285.0,165 L 286.4967044551347,174.4 L 284.25544265598376,178.8 L 286.14323475299454,183.2 L 284.3817478401328,187.6 L 285.0,197" style="animation-delay: 1.7463981787543188s;"/>
     <rect class="day fire-white" x="300" y="66" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 311.0,61 L 314.119020191612,70.4 L 314.83124238328423,74.8 L 310.1008157940064,79.2 L 312.8295931022123,83.6 L 311.0,93" style="animation-delay: 1.9365390923476207s;"/>
+    <path class="lightning" d="M 311.0,61 L 313.4179691372135,70.4 L 316.7980067911255,74.8 L 308.26270416232245,79.2 L 309.8329845771885,83.6 L 311.0,93" style="animation-delay: 0.10301772991982161s;"/>
     <rect class="day fire-white" x="300" y="92" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 311.0,87 L 311.3380061346083,96.4 L 306.55548459865923,100.8 L 312.72321808631966,105.2 L 315.1817696823652,109.6 L 311.0,119" style="animation-delay: 0.8363106148806023s;"/>
+    <path class="lightning" d="M 311.0,87 L 309.5433420939982,96.4 L 312.5924299468492,100.8 L 307.2619130216214,105.2 L 310.816106066827,109.6 L 311.0,119" style="animation-delay: 0.9201657386561661s;"/>
     <rect class="day fire-red" x="300" y="118" width="22" height="22" fill="url(#fireGradientRed)"/>
     <rect class="day fire-white" x="326" y="66" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 337.0,61 L 335.4804668377051,70.4 L 338.8880533990057,74.8 L 335.7209855869053,79.2 L 338.69759614871697,83.6 L 337.0,93" style="animation-delay: 1.0869782147853138s;"/>
+    <path class="lightning" d="M 337.0,61 L 340.7216431175851,70.4 L 341.65880817474647,74.8 L 339.2158038892242,79.2 L 332.12994772709953,83.6 L 337.0,93" style="animation-delay: 1.8623552048994354s;"/>
     <rect class="day fire-red" x="352" y="66" width="22" height="22" fill="url(#fireGradientRed)"/>
     <rect class="day fire-white" x="352" y="92" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 363.0,87 L 359.4602930300712,96.4 L 364.648431222,100.8 L 365.9839294313071,105.2 L 363.36413975400734,109.6 L 363.0,119" style="animation-delay: 0.7884559281358228s;"/>
+    <path class="lightning" d="M 363.0,87 L 363.2837238672598,96.4 L 359.7003268585113,100.8 L 359.8683707494567,105.2 L 363.8741523068352,109.6 L 363.0,119" style="animation-delay: 1.1446297376022996s;"/>
     <rect class="day fire-red" x="352" y="118" width="22" height="22" fill="url(#fireGradientRed)"/>
     <rect class="day fire-white" x="352" y="144" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 363.0,139 L 364.7538029085763,148.4 L 368.9839859007848,152.8 L 359.1606005525247,157.2 L 366.7950448994089,161.6 L 363.0,171" style="animation-delay: 1.2713803080317914s;"/>
+    <path class="lightning" d="M 363.0,139 L 362.6852468557682,148.4 L 366.44756027665613,152.8 L 360.3021309559878,157.2 L 360.682500817372,161.6 L 363.0,171" style="animation-delay: 0.19740938336675962s;"/>
     <rect class="day fire-white" x="352" y="170" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 363.0,165 L 364.6780323157641,174.4 L 363.35334424892324,178.8 L 364.18070691834714,183.2 L 359.05988372536336,187.6 L 363.0,197" style="animation-delay: 1.672768088971105s;"/>
+    <path class="lightning" d="M 363.0,165 L 364.8435888725019,174.4 L 361.3977308338036,178.8 L 366.0367242176492,183.2 L 362.5433258739916,187.6 L 363.0,197" style="animation-delay: 0.050676430787158555s;"/>
     <rect class="day fire-white" x="378" y="66" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 389.0,61 L 390.40374136632624,70.4 L 383.249360982771,74.8 L 385.56505096939316,79.2 L 384.3447947503994,83.6 L 389.0,93" style="animation-delay: 0.5007111578489463s;"/>
+    <path class="lightning" d="M 389.0,61 L 385.79758467419066,70.4 L 394.5530702225587,74.8 L 388.3817686204239,79.2 L 392.5557741967893,83.6 L 389.0,93" style="animation-delay: 0.4425230806213054s;"/>
     <rect class="day fire-white" x="378" y="92" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 389.0,87 L 387.956995247141,96.4 L 390.1793546020738,100.8 L 388.0012177512024,105.2 L 390.2535487552276,109.6 L 389.0,119" style="animation-delay: 0.532400464114891s;"/>
+    <path class="lightning" d="M 389.0,87 L 392.44361272155487,96.4 L 393.7048523764446,100.8 L 386.84787315201845,105.2 L 385.68881155285726,109.6 L 389.0,119" style="animation-delay: 0.9461230991277914s;"/>
     <rect class="day fire-white" x="378" y="170" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 389.0,165 L 386.70001939448736,174.4 L 389.815127679446,178.8 L 385.487329911347,183.2 L 384.4224249726727,187.6 L 389.0,197" style="animation-delay: 0.1767292822638593s;"/>
+    <path class="lightning" d="M 389.0,165 L 390.61480025741315,174.4 L 387.79743651469283,178.8 L 389.98552301936934,183.2 L 385.9795579737579,187.6 L 389.0,197" style="animation-delay: 1.7396091457002723s;"/>
     <rect class="day fire-white" x="378" y="196" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 389.0,191 L 388.32662574713095,200.4 L 386.2733276491497,204.8 L 391.43324267983076,209.2 L 388.98983500347947,213.6 L 389.0,223" style="animation-delay: 0.39582434404518607s;"/>
+    <path class="lightning" d="M 389.0,191 L 387.10956866169704,200.4 L 383.97272332055013,204.8 L 388.8182083099884,209.2 L 384.1800262960867,213.6 L 389.0,223" style="animation-delay: 0.9022024101160864s;"/>
     <rect class="day fire-white" x="404" y="66" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 415.0,61 L 412.8723997989325,70.4 L 409.36291412635126,74.8 L 416.48957455081705,79.2 L 415.1998945926853,83.6 L 415.0,93" style="animation-delay: 1.4418574091020029s;"/>
+    <path class="lightning" d="M 415.0,61 L 415.691540564448,70.4 L 419.1609476921618,74.8 L 417.34314318098285,79.2 L 412.06581777434747,83.6 L 415.0,93" style="animation-delay: 0.39265829685415143s;"/>
     <rect class="day fire-white" x="404" y="92" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 415.0,87 L 412.3149253984942,96.4 L 420.00568461472204,100.8 L 414.6061885766846,105.2 L 415.7843070458196,109.6 L 415.0,119" style="animation-delay: 1.51500926873666s;"/>
+    <path class="lightning" d="M 415.0,87 L 415.5166975614016,96.4 L 419.98046863526497,100.8 L 415.35605239084566,105.2 L 412.1017962044571,109.6 L 415.0,119" style="animation-delay: 0.35649832604495857s;"/>
     <rect class="day fire-white" x="404" y="118" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 415.0,113 L 412.59687866292586,122.4 L 409.82458231126566,126.8 L 417.5847894571412,131.2 L 419.6364269457375,135.6 L 415.0,145" style="animation-delay: 1.2213158457126212s;"/>
+    <path class="lightning" d="M 415.0,113 L 416.9052555846016,122.4 L 410.72918678747106,126.8 L 417.2494613490969,131.2 L 411.00037275712157,135.6 L 415.0,145" style="animation-delay: 0.5032952401330917s;"/>
     <rect class="day fire-white" x="404" y="170" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 415.0,165 L 414.8682734302173,174.4 L 418.66365175466507,178.8 L 412.25779802965064,183.2 L 418.0043676977807,187.6 L 415.0,197" style="animation-delay: 0.16498703830963102s;"/>
+    <path class="lightning" d="M 415.0,165 L 418.26403804471414,174.4 L 417.9234638974512,178.8 L 415.4450656323101,183.2 L 415.3803904586179,187.6 L 415.0,197" style="animation-delay: 1.1086316241108622s;"/>
     <rect class="day fire-white" x="404" y="196" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 415.0,191 L 414.582476853005,200.4 L 415.4926971826228,204.8 L 416.31981467532995,209.2 L 418.6531516662336,213.6 L 415.0,223" style="animation-delay: 1.2000339597090826s;"/>
+    <path class="lightning" d="M 415.0,191 L 415.139892334568,200.4 L 412.60601466854564,204.8 L 415.6088920331741,209.2 L 414.60611212668096,213.6 L 415.0,223" style="animation-delay: 1.2601987758132014s;"/>
     <rect class="day fire-white" x="430" y="40" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 441.0,35 L 437.96776673163555,44.4 L 440.2820361123028,48.8 L 441.3868300908855,53.2 L 440.496365825594,57.6 L 441.0,67" style="animation-delay: 1.065623658822288s;"/>
+    <path class="lightning" d="M 441.0,35 L 439.99300653058816,44.4 L 437.64204777773585,48.8 L 441.91104067687746,53.2 L 443.0671737868667,57.6 L 441.0,67" style="animation-delay: 0.4485830428561104s;"/>
     <rect class="day fire-white" x="430" y="66" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 441.0,61 L 440.55541576022074,70.4 L 435.73768234047037,74.8 L 441.0871421229629,79.2 L 436.26491434543857,83.6 L 441.0,93" style="animation-delay: 0.6278484406025655s;"/>
+    <path class="lightning" d="M 441.0,61 L 442.62700062862785,70.4 L 437.8261066706084,74.8 L 441.8164582944269,79.2 L 441.73909019848867,83.6 L 441.0,93" style="animation-delay: 1.8159955745473706s;"/>
     <rect class="day fire-red" x="430" y="92" width="22" height="22" fill="url(#fireGradientRed)"/>
     <rect class="day fire-white" x="430" y="118" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 441.0,113 L 443.2199835606022,122.4 L 437.40660378196714,126.8 L 437.11767136645864,131.2 L 445.3078823577055,135.6 L 441.0,145" style="animation-delay: 1.7341592747223469s;"/>
+    <path class="lightning" d="M 441.0,113 L 442.70962425777606,122.4 L 445.1118093304082,126.8 L 441.916689524397,131.2 L 445.41180733331777,135.6 L 441.0,145" style="animation-delay: 1.9072287196564215s;"/>
     <rect class="day fire-white" x="430" y="144" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 441.0,139 L 440.46869134406325,148.4 L 439.13932964742327,152.8 L 437.0633557322083,157.2 L 444.8231705582835,161.6 L 441.0,171" style="animation-delay: 1.42810203785322s;"/>
+    <path class="lightning" d="M 441.0,139 L 444.24169166926714,148.4 L 444.96036739185837,152.8 L 437.45965741541573,157.2 L 437.55332379095614,161.6 L 441.0,171" style="animation-delay: 1.155714276736243s;"/>
     <rect class="day fire-white" x="430" y="170" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 441.0,165 L 442.56562849487415,174.4 L 443.0916977161175,178.8 L 438.89550243895036,183.2 L 436.68113128297136,187.6 L 441.0,197" style="animation-delay: 1.1261629062435266s;"/>
+    <path class="lightning" d="M 441.0,165 L 444.1878476258105,174.4 L 443.9016859344718,178.8 L 439.1700449271323,183.2 L 439.4412015429584,187.6 L 441.0,197" style="animation-delay: 0.35612817722405143s;"/>
     <rect class="day fire-white" x="456" y="92" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 467.0,87 L 467.54577675856393,96.4 L 472.99288698905326,100.8 L 470.73644745529725,105.2 L 471.46279818689743,109.6 L 467.0,119" style="animation-delay: 0.22120617222570838s;"/>
+    <path class="lightning" d="M 467.0,87 L 467.7888322540276,96.4 L 462.08962742846995,100.8 L 465.0531756751393,105.2 L 462.65164042030125,109.6 L 467.0,119" style="animation-delay: 1.1288444645840294s;"/>
     <rect class="day fire-red" x="482" y="92" width="22" height="22" fill="url(#fireGradientRed)"/>
 
     <defs>
