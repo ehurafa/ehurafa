@@ -148,7 +148,7 @@
     
     <!-- Título -->
     <text x="15" y="25" fill="#24292f" font-size="12" font-weight="400">
-        <tspan fill="#ff6b00" font-weight="600">1351</tspan> contribuições nos últimos 6 meses
+        <tspan fill="#ff6b00" font-weight="600">1362</tspan> contribuições nos últimos 6 meses
     </text>
     
     <!-- Labels dos dias -->
@@ -156,226 +156,218 @@
     <text x="25" y="134" text-anchor="end">Qua</text>
     <text x="25" y="186" text-anchor="end">Sex</text>
     <text x="40" y="35">Jul</text>
-    <text x="144" y="35">Ago</text>
-    <text x="274" y="35">Set</text>
-    <text x="378" y="35">Out</text>
-    <text x="482" y="35">Nov</text>
-    <text x="612" y="35">Dez</text>
-    <rect class="day" x="40" y="40" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
-    <rect class="day" x="40" y="66" width="22" height="22" fill="rgb(255,100,40)"/>
-    <rect class="day" x="40" y="170" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
+    <text x="118" y="35">Ago</text>
+    <text x="248" y="35">Set</text>
+    <text x="352" y="35">Out</text>
+    <text x="456" y="35">Nov</text>
+    <text x="586" y="35">Dez</text>
+    <rect class="day" x="40" y="40" width="22" height="22" fill="#ffff3e"/>
+    <rect class="day" x="40" y="66" width="22" height="22" fill="#ebedf0"/>
+    <rect class="day" x="40" y="92" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
+    <rect class="day" x="40" y="118" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
+    <rect class="day" x="40" y="144" width="22" height="22" fill="#ebedf0"/>
+    <rect class="day" x="40" y="170" width="22" height="22" fill="#ebedf0"/>
     <rect class="day" x="40" y="196" width="22" height="22" fill="#ebedf0"/>
-    <rect class="day" x="66" y="40" width="22" height="22" fill="#ffff3e"/>
-    <rect class="day" x="66" y="66" width="22" height="22" fill="#ebedf0"/>
-    <rect class="day" x="66" y="92" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
-    <rect class="day" x="66" y="118" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
-    <rect class="day" x="66" y="144" width="22" height="22" fill="#ebedf0"/>
+    <rect class="day" x="66" y="40" width="22" height="22" fill="#ebedf0"/>
+    <rect class="day" x="66" y="66" width="22" height="22" fill="#FFD700"/>
+    <rect class="day" x="66" y="92" width="22" height="22" fill="#ffff3e"/>
+    <rect class="day" x="66" y="118" width="22" height="22" fill="#ffff3e"/>
+    <rect class="day" x="66" y="144" width="22" height="22" fill="#FFD700"/>
     <rect class="day" x="66" y="170" width="22" height="22" fill="#ebedf0"/>
     <rect class="day" x="66" y="196" width="22" height="22" fill="#ebedf0"/>
     <rect class="day" x="92" y="40" width="22" height="22" fill="#ebedf0"/>
-    <rect class="day" x="92" y="66" width="22" height="22" fill="#FFD700"/>
-    <rect class="day" x="92" y="92" width="22" height="22" fill="#ffff3e"/>
-    <rect class="day" x="92" y="118" width="22" height="22" fill="#ffff3e"/>
-    <rect class="day" x="92" y="144" width="22" height="22" fill="#FFD700"/>
-    <rect class="day" x="92" y="170" width="22" height="22" fill="#ebedf0"/>
+    <rect class="day" x="92" y="92" width="22" height="22" fill="rgb(255,160,90)"/>
+    <rect class="day" x="92" y="118" width="22" height="22" fill="#FFD700"/>
+    <rect class="day" x="92" y="144" width="22" height="22" fill="#ebedf0"/>
+    <rect class="day" x="92" y="170" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
     <rect class="day" x="92" y="196" width="22" height="22" fill="#ebedf0"/>
     <rect class="day" x="118" y="40" width="22" height="22" fill="#ebedf0"/>
-    <rect class="day" x="118" y="92" width="22" height="22" fill="rgb(255,160,90)"/>
-    <rect class="day" x="118" y="118" width="22" height="22" fill="#FFD700"/>
-    <rect class="day" x="118" y="144" width="22" height="22" fill="#ebedf0"/>
-    <rect class="day" x="118" y="170" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
+    <rect class="day" x="118" y="66" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
+    <rect class="day" x="118" y="92" width="22" height="22" fill="rgb(255,130,60)"/>
+    <rect class="day" x="118" y="118" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
+    <rect class="day" x="118" y="170" width="22" height="22" fill="#ebedf0"/>
     <rect class="day" x="118" y="196" width="22" height="22" fill="#ebedf0"/>
     <rect class="day" x="144" y="40" width="22" height="22" fill="#ebedf0"/>
     <rect class="day" x="144" y="66" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
-    <rect class="day" x="144" y="92" width="22" height="22" fill="rgb(255,130,60)"/>
-    <rect class="day" x="144" y="118" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
     <rect class="day" x="144" y="170" width="22" height="22" fill="#ebedf0"/>
     <rect class="day" x="144" y="196" width="22" height="22" fill="#ebedf0"/>
-    <rect class="day" x="170" y="40" width="22" height="22" fill="#ebedf0"/>
     <rect class="day" x="170" y="66" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
-    <rect class="day" x="170" y="170" width="22" height="22" fill="#ebedf0"/>
-    <rect class="day" x="170" y="196" width="22" height="22" fill="#ebedf0"/>
-    <rect class="day" x="196" y="66" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
-    <rect class="day" x="196" y="144" width="22" height="22" fill="rgb(255,100,40)"/>
-    <rect class="day" x="196" y="196" width="22" height="22" fill="#ffff3e"/>
-    <rect class="day" x="222" y="118" width="22" height="22" fill="rgb(255,160,90)"/>
-    <rect class="day" x="248" y="40" width="22" height="22" fill="rgb(255,160,90)"/>
+    <rect class="day" x="170" y="144" width="22" height="22" fill="rgb(255,100,40)"/>
+    <rect class="day" x="170" y="196" width="22" height="22" fill="#ffff3e"/>
+    <rect class="day" x="196" y="118" width="22" height="22" fill="rgb(255,160,90)"/>
+    <rect class="day" x="222" y="40" width="22" height="22" fill="rgb(255,160,90)"/>
+    <rect class="day" x="222" y="196" width="22" height="22" fill="rgb(255,160,90)"/>
+    <rect class="day" x="248" y="40" width="22" height="22" fill="#ebedf0"/>
+    <rect class="day" x="248" y="144" width="22" height="22" fill="#ffff3e"/>
+    <rect class="day" x="248" y="170" width="22" height="22" fill="#ebedf0"/>
     <rect class="day" x="248" y="196" width="22" height="22" fill="rgb(255,160,90)"/>
-    <rect class="day" x="274" y="40" width="22" height="22" fill="#ebedf0"/>
-    <rect class="day" x="274" y="144" width="22" height="22" fill="#ffff3e"/>
-    <rect class="day" x="274" y="170" width="22" height="22" fill="#ebedf0"/>
-    <rect class="day" x="274" y="196" width="22" height="22" fill="rgb(255,160,90)"/>
-    <rect class="day" x="300" y="40" width="22" height="22" fill="#ffff3e"/>
-    <rect class="day" x="300" y="92" width="22" height="22" fill="rgb(255,130,60)"/>
-    <rect class="day" x="300" y="118" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
-    <rect class="day" x="300" y="144" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
-    <rect class="day" x="300" y="170" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
-    <rect class="day" x="300" y="196" width="22" height="22" fill="#ffff3e"/>
-    <rect class="day" x="326" y="40" width="22" height="22" fill="rgb(255,160,90)"/>
-    <rect class="day" x="326" y="196" width="22" height="22" fill="rgb(255,100,40)"/>
+    <rect class="day" x="274" y="40" width="22" height="22" fill="#ffff3e"/>
+    <rect class="day" x="274" y="92" width="22" height="22" fill="rgb(255,130,60)"/>
+    <rect class="day" x="274" y="118" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
+    <rect class="day" x="274" y="144" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
+    <rect class="day" x="274" y="170" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
+    <rect class="day" x="274" y="196" width="22" height="22" fill="#ffff3e"/>
+    <rect class="day" x="300" y="40" width="22" height="22" fill="rgb(255,160,90)"/>
+    <rect class="day" x="300" y="196" width="22" height="22" fill="rgb(255,100,40)"/>
+    <rect class="day" x="326" y="40" width="22" height="22" fill="#ffff3e"/>
+    <rect class="day" x="326" y="118" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
+    <rect class="day" x="326" y="144" width="22" height="22" fill="rgb(255,160,90)"/>
     <rect class="day" x="352" y="40" width="22" height="22" fill="#ffff3e"/>
-    <rect class="day" x="352" y="118" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
-    <rect class="day" x="352" y="144" width="22" height="22" fill="rgb(255,160,90)"/>
-    <rect class="day" x="378" y="40" width="22" height="22" fill="#ffff3e"/>
-    <rect class="day" x="378" y="144" width="22" height="22" fill="#ebedf0"/>
-    <rect class="day" x="404" y="196" width="22" height="22" fill="rgb(255,160,90)"/>
-    <rect class="day" x="430" y="40" width="22" height="22" fill="#ebedf0"/>
-    <rect class="day" x="430" y="66" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
+    <rect class="day" x="352" y="144" width="22" height="22" fill="#ebedf0"/>
+    <rect class="day" x="378" y="196" width="22" height="22" fill="rgb(255,160,90)"/>
+    <rect class="day" x="404" y="40" width="22" height="22" fill="#ebedf0"/>
+    <rect class="day" x="404" y="66" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
+    <rect class="day" x="404" y="118" width="22" height="22" fill="#ebedf0"/>
+    <rect class="day" x="404" y="144" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
+    <rect class="day" x="404" y="170" width="22" height="22" fill="rgb(255,60,30)"/>
+    <rect class="day" x="404" y="196" width="22" height="22" fill="#ebedf0"/>
+    <rect class="day" x="430" y="40" width="22" height="22" fill="rgb(255,130,60)"/>
+    <rect class="day" x="430" y="66" width="22" height="22" fill="rgb(255,160,90)"/>
     <rect class="day" x="430" y="118" width="22" height="22" fill="#ebedf0"/>
     <rect class="day" x="430" y="144" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
-    <rect class="day" x="430" y="170" width="22" height="22" fill="rgb(255,60,30)"/>
+    <rect class="day" x="430" y="170" width="22" height="22" fill="#ebedf0"/>
     <rect class="day" x="430" y="196" width="22" height="22" fill="#ebedf0"/>
-    <rect class="day" x="456" y="40" width="22" height="22" fill="rgb(255,130,60)"/>
-    <rect class="day" x="456" y="66" width="22" height="22" fill="rgb(255,160,90)"/>
+    <rect class="day" x="456" y="40" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
+    <rect class="day" x="456" y="66" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
+    <rect class="day" x="456" y="92" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
     <rect class="day" x="456" y="118" width="22" height="22" fill="#ebedf0"/>
-    <rect class="day" x="456" y="144" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
-    <rect class="day" x="456" y="170" width="22" height="22" fill="#ebedf0"/>
+    <rect class="day" x="456" y="144" width="22" height="22" fill="#ebedf0"/>
+    <rect class="day" x="456" y="170" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
     <rect class="day" x="456" y="196" width="22" height="22" fill="#ebedf0"/>
-    <rect class="day" x="482" y="40" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
-    <rect class="day" x="482" y="66" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
-    <rect class="day" x="482" y="92" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
-    <rect class="day" x="482" y="118" width="22" height="22" fill="#ebedf0"/>
-    <rect class="day" x="482" y="144" width="22" height="22" fill="#ebedf0"/>
-    <rect class="day" x="482" y="170" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
+    <rect class="day" x="482" y="40" width="22" height="22" fill="#ebedf0"/>
+    <rect class="day" x="482" y="66" width="22" height="22" fill="#ebedf0"/>
+    <rect class="day" x="482" y="92" width="22" height="22" fill="#ebedf0"/>
+    <rect class="day" x="482" y="118" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
+    <rect class="day" x="482" y="144" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
+    <rect class="day" x="482" y="170" width="22" height="22" fill="#ebedf0"/>
     <rect class="day" x="482" y="196" width="22" height="22" fill="#ebedf0"/>
-    <rect class="day" x="508" y="40" width="22" height="22" fill="#ebedf0"/>
+    <rect class="day" x="508" y="40" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
     <rect class="day" x="508" y="66" width="22" height="22" fill="#ebedf0"/>
-    <rect class="day" x="508" y="92" width="22" height="22" fill="#ebedf0"/>
+    <rect class="day" x="508" y="92" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
     <rect class="day" x="508" y="118" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
-    <rect class="day" x="508" y="144" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
-    <rect class="day" x="508" y="170" width="22" height="22" fill="#ebedf0"/>
+    <rect class="day" x="508" y="144" width="22" height="22" fill="#ebedf0"/>
+    <rect class="day" x="508" y="170" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
     <rect class="day" x="508" y="196" width="22" height="22" fill="#ebedf0"/>
-    <rect class="day" x="534" y="40" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
-    <rect class="day" x="534" y="66" width="22" height="22" fill="#ebedf0"/>
+    <rect class="day" x="534" y="40" width="22" height="22" fill="#ebedf0"/>
+    <rect class="day" x="534" y="66" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
     <rect class="day" x="534" y="92" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
-    <rect class="day" x="534" y="118" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
+    <rect class="day" x="534" y="118" width="22" height="22" fill="#ebedf0"/>
     <rect class="day" x="534" y="144" width="22" height="22" fill="#ebedf0"/>
-    <rect class="day" x="534" y="170" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
+    <rect class="day" x="534" y="170" width="22" height="22" fill="#ebedf0"/>
     <rect class="day" x="534" y="196" width="22" height="22" fill="#ebedf0"/>
-    <rect class="day" x="560" y="40" width="22" height="22" fill="#ebedf0"/>
-    <rect class="day" x="560" y="66" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
-    <rect class="day" x="560" y="92" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
+    <rect class="day" x="560" y="40" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
+    <rect class="day" x="560" y="66" width="22" height="22" fill="#ebedf0"/>
+    <rect class="day" x="560" y="92" width="22" height="22" fill="#ebedf0"/>
     <rect class="day" x="560" y="118" width="22" height="22" fill="#ebedf0"/>
-    <rect class="day" x="560" y="144" width="22" height="22" fill="#ebedf0"/>
+    <rect class="day" x="560" y="144" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
     <rect class="day" x="560" y="170" width="22" height="22" fill="#ebedf0"/>
-    <rect class="day" x="560" y="196" width="22" height="22" fill="#ebedf0"/>
-    <rect class="day" x="586" y="40" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
+    <rect class="day" x="560" y="196" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
+    <rect class="day" x="586" y="40" width="22" height="22" fill="#ebedf0"/>
     <rect class="day" x="586" y="66" width="22" height="22" fill="#ebedf0"/>
     <rect class="day" x="586" y="92" width="22" height="22" fill="#ebedf0"/>
     <rect class="day" x="586" y="118" width="22" height="22" fill="#ebedf0"/>
-    <rect class="day" x="586" y="144" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
+    <rect class="day" x="586" y="144" width="22" height="22" fill="#ebedf0"/>
     <rect class="day" x="586" y="170" width="22" height="22" fill="#ebedf0"/>
-    <rect class="day" x="586" y="196" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
+    <rect class="day" x="586" y="196" width="22" height="22" fill="#ebedf0"/>
     <rect class="day" x="612" y="40" width="22" height="22" fill="#ebedf0"/>
     <rect class="day" x="612" y="66" width="22" height="22" fill="#ebedf0"/>
     <rect class="day" x="612" y="92" width="22" height="22" fill="#ebedf0"/>
     <rect class="day" x="612" y="118" width="22" height="22" fill="#ebedf0"/>
     <rect class="day" x="612" y="144" width="22" height="22" fill="#ebedf0"/>
-    <rect class="day" x="612" y="170" width="22" height="22" fill="#ebedf0"/>
+    <rect class="day" x="612" y="170" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
     <rect class="day" x="612" y="196" width="22" height="22" fill="#ebedf0"/>
     <rect class="day" x="638" y="40" width="22" height="22" fill="#ebedf0"/>
-    <rect class="day" x="638" y="66" width="22" height="22" fill="#ebedf0"/>
+    <rect class="day" x="638" y="66" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
     <rect class="day" x="638" y="92" width="22" height="22" fill="#ebedf0"/>
     <rect class="day" x="638" y="118" width="22" height="22" fill="#ebedf0"/>
     <rect class="day" x="638" y="144" width="22" height="22" fill="#ebedf0"/>
-    <rect class="day" x="638" y="170" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
-    <rect class="day" x="638" y="196" width="22" height="22" fill="#ebedf0"/>
+    <rect class="day" x="638" y="170" width="22" height="22" fill="#ebedf0"/>
     <rect class="day" x="664" y="40" width="22" height="22" fill="#ebedf0"/>
-    <rect class="day" x="664" y="66" width="22" height="22" fill="hsl(60, 100%, 92%)"/>
-    <rect class="day" x="664" y="92" width="22" height="22" fill="#ebedf0"/>
-    <rect class="day" x="664" y="118" width="22" height="22" fill="#ebedf0"/>
-    <rect class="day" x="664" y="144" width="22" height="22" fill="#ebedf0"/>
-    <rect class="day" x="664" y="170" width="22" height="22" fill="#ebedf0"/>
-    <rect class="day" x="664" y="196" width="22" height="22" fill="#ebedf0"/>
-    <rect class="day fire-red" x="40" y="92" width="22" height="22" fill="url(#fireGradientRed)"/>
-    <rect class="day fire-white" x="40" y="118" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 51.0,113 L 54.526330411226,122.4 L 48.47502834389134,126.8 L 50.965259090359645,131.2 L 51.168868040522476,135.6 L 51.0,145" style="animation-delay: 1.893584314334966s;"/>
-    <rect class="day fire-white" x="40" y="144" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 51.0,139 L 50.956950330286915,148.4 L 48.18946444737233,152.8 L 52.89382676865584,157.2 L 54.38993847887875,161.6 L 51.0,171" style="animation-delay: 1.8988646886477525s;"/>
-    <rect class="day fire-red" x="118" y="66" width="22" height="22" fill="url(#fireGradientRed)"/>
-    <rect class="day fire-white" x="144" y="144" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 155.0,139 L 154.39793029269214,148.4 L 151.74282086477456,152.8 L 157.9259658615503,157.2 L 159.55643102015108,161.6 L 155.0,171" style="animation-delay: 1.0067100056714735s;"/>
-    <rect class="day fire-red" x="170" y="92" width="22" height="22" fill="url(#fireGradientRed)"/>
+    <rect class="day fire-red" x="92" y="66" width="22" height="22" fill="url(#fireGradientRed)"/>
+    <rect class="day fire-white" x="118" y="144" width="22" height="22" fill="url(#fireGradientWhite)"/>
+    <path class="lightning" d="M 129.0,139 L 130.27554820675925,148.4 L 134.1699079061246,152.8 L 126.94225317472332,157.2 L 126.66356930578189,161.6 L 129.0,171" style="animation-delay: 1.1105103337458582s;"/>
+    <rect class="day fire-red" x="144" y="92" width="22" height="22" fill="url(#fireGradientRed)"/>
+    <rect class="day fire-white" x="144" y="118" width="22" height="22" fill="url(#fireGradientWhite)"/>
+    <path class="lightning" d="M 155.0,113 L 152.6005357275895,122.4 L 158.88951906719043,126.8 L 155.00177488900619,131.2 L 155.51167944082854,135.6 L 155.0,145" style="animation-delay: 0.20574696693642203s;"/>
+    <rect class="day fire-red" x="144" y="144" width="22" height="22" fill="url(#fireGradientRed)"/>
+    <rect class="day fire-white" x="170" y="40" width="22" height="22" fill="url(#fireGradientWhite)"/>
+    <path class="lightning" d="M 181.0,35 L 177.0119209213462,44.4 L 178.94725314954718,48.8 L 179.91621134350692,53.2 L 182.61092718297277,57.6 L 181.0,67" style="animation-delay: 0.5112782256803798s;"/>
+    <rect class="day fire-white" x="170" y="92" width="22" height="22" fill="url(#fireGradientWhite)"/>
+    <path class="lightning" d="M 181.0,87 L 182.79855808405526,96.4 L 185.55926516068905,100.8 L 181.03695311292495,105.2 L 185.24240258266104,109.6 L 181.0,119" style="animation-delay: 0.03388469517403281s;"/>
     <rect class="day fire-white" x="170" y="118" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 181.0,113 L 184.79431385830478,122.4 L 181.76044150840266,126.8 L 180.20961741718386,131.2 L 182.33888277410412,135.6 L 181.0,145" style="animation-delay: 0.005545402928775145s;"/>
-    <rect class="day fire-red" x="170" y="144" width="22" height="22" fill="url(#fireGradientRed)"/>
+    <path class="lightning" d="M 181.0,113 L 180.32791121698108,122.4 L 176.5196139229563,126.8 L 182.75619218081195,131.2 L 180.32687680687982,135.6 L 181.0,145" style="animation-delay: 1.1786158455649745s;"/>
+    <rect class="day fire-white" x="170" y="170" width="22" height="22" fill="url(#fireGradientWhite)"/>
+    <path class="lightning" d="M 181.0,165 L 179.16746416731488,174.4 L 175.11037952255538,178.8 L 180.40233540493162,183.2 L 181.86709343939978,187.6 L 181.0,197" style="animation-delay: 0.35345012859689917s;"/>
     <rect class="day fire-white" x="196" y="40" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 207.0,35 L 207.0535226359357,44.4 L 205.43116674954572,48.8 L 210.3673981086653,53.2 L 206.0102934086195,57.6 L 207.0,67" style="animation-delay: 1.635176263617396s;"/>
+    <path class="lightning" d="M 207.0,35 L 205.63745437534993,44.4 L 202.1357789071671,48.8 L 205.7907699623909,53.2 L 209.08177219197566,57.6 L 207.0,67" style="animation-delay: 1.3112166243271326s;"/>
+    <rect class="day fire-white" x="196" y="66" width="22" height="22" fill="url(#fireGradientWhite)"/>
+    <path class="lightning" d="M 207.0,61 L 209.61614659515197,70.4 L 201.103646534715,74.8 L 206.00171912728413,79.2 L 205.51530095648863,83.6 L 207.0,93" style="animation-delay: 1.2724630938705017s;"/>
     <rect class="day fire-white" x="196" y="92" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 207.0,87 L 205.44906218376647,96.4 L 203.49962359293116,100.8 L 203.56181653268519,105.2 L 203.29479026431568,109.6 L 207.0,119" style="animation-delay: 1.2860778695538215s;"/>
-    <rect class="day fire-white" x="196" y="118" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 207.0,113 L 208.141950809446,122.4 L 211.39869902992703,126.8 L 203.48831788181738,131.2 L 209.6982254108747,135.6 L 207.0,145" style="animation-delay: 1.012626352779021s;"/>
+    <path class="lightning" d="M 207.0,87 L 205.70087230031274,96.4 L 206.21846629271485,100.8 L 208.13973763887117,105.2 L 203.42258196930416,109.6 L 207.0,119" style="animation-delay: 1.0107216922159583s;"/>
+    <rect class="day fire-white" x="196" y="144" width="22" height="22" fill="url(#fireGradientWhite)"/>
+    <path class="lightning" d="M 207.0,139 L 204.47506166636344,148.4 L 205.42688799788147,152.8 L 206.4457377372836,157.2 L 208.69785485914886,161.6 L 207.0,171" style="animation-delay: 1.4957550324750268s;"/>
     <rect class="day fire-white" x="196" y="170" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 207.0,165 L 208.11387686850358,174.4 L 207.14668375089047,178.8 L 205.03546609078387,183.2 L 207.27759026088646,187.6 L 207.0,197" style="animation-delay: 0.9732161986722025s;"/>
-    <rect class="day fire-white" x="222" y="40" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 233.0,35 L 233.6949313759844,44.4 L 238.71305033568652,48.8 L 236.73519836970502,53.2 L 229.94288327066607,57.6 L 233.0,67" style="animation-delay: 0.4372621347407035s;"/>
+    <path class="lightning" d="M 207.0,165 L 204.04552051474104,174.4 L 211.93500209485103,178.8 L 205.6599119395515,183.2 L 203.64913610427303,187.6 L 207.0,197" style="animation-delay: 0.06276355692372815s;"/>
+    <rect class="day fire-white" x="196" y="196" width="22" height="22" fill="url(#fireGradientWhite)"/>
+    <path class="lightning" d="M 207.0,191 L 208.29244188715555,200.4 L 202.17783120510506,204.8 L 203.0002354280931,209.2 L 208.57673785732092,213.6 L 207.0,223" style="animation-delay: 1.5617934902608612s;"/>
     <rect class="day fire-white" x="222" y="66" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 233.0,61 L 236.56826345564485,70.4 L 235.43739434833915,74.8 L 232.16166479151266,79.2 L 235.06139469485848,83.6 L 233.0,93" style="animation-delay: 0.3156255656168214s;"/>
+    <path class="lightning" d="M 233.0,61 L 229.89868745619896,70.4 L 235.15754433599966,74.8 L 234.3712443159115,79.2 L 234.88832744971722,83.6 L 233.0,93" style="animation-delay: 0.4793358711803295s;"/>
     <rect class="day fire-white" x="222" y="92" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 233.0,87 L 232.52788573541488,96.4 L 232.67073339700715,100.8 L 235.18013412050456,105.2 L 230.3197838061503,109.6 L 233.0,119" style="animation-delay: 1.203778281884149s;"/>
+    <path class="lightning" d="M 233.0,87 L 234.85465646808862,96.4 L 229.33295948730228,100.8 L 231.50747145690562,105.2 L 237.2839524405283,109.6 L 233.0,119" style="animation-delay: 1.977479785823969s;"/>
+    <rect class="day fire-white" x="222" y="118" width="22" height="22" fill="url(#fireGradientWhite)"/>
+    <path class="lightning" d="M 233.0,113 L 229.7950567858141,122.4 L 238.41135119320057,126.8 L 235.1101532891004,131.2 L 234.22914322973514,135.6 L 233.0,145" style="animation-delay: 1.0701347838106965s;"/>
     <rect class="day fire-white" x="222" y="144" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 233.0,139 L 236.24926858404612,148.4 L 227.58795384415396,152.8 L 231.46692435422787,157.2 L 228.55515266190702,161.6 L 233.0,171" style="animation-delay: 0.48920791262189267s;"/>
+    <path class="lightning" d="M 233.0,139 L 229.27379299561304,148.4 L 231.79784433569614,152.8 L 234.4571827921123,157.2 L 229.1348366579289,161.6 L 233.0,171" style="animation-delay: 0.9501361083454247s;"/>
     <rect class="day fire-white" x="222" y="170" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 233.0,165 L 236.03165701172745,174.4 L 229.80301454111947,178.8 L 233.05377201665837,183.2 L 234.19679452519273,187.6 L 233.0,197" style="animation-delay: 0.5702701452664303s;"/>
-    <rect class="day fire-white" x="222" y="196" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 233.0,191 L 229.24162470190282,200.4 L 231.02687005642053,204.8 L 233.53001274473294,209.2 L 230.91129131367677,213.6 L 233.0,223" style="animation-delay: 0.9566287192798402s;"/>
+    <path class="lightning" d="M 233.0,165 L 230.67900214744236,174.4 L 234.15173935525306,178.8 L 229.1061294934155,183.2 L 232.08277790803476,187.6 L 233.0,197" style="animation-delay: 0.1893924486574612s;"/>
     <rect class="day fire-white" x="248" y="66" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 259.0,61 L 257.28786644771253,70.4 L 264.4973214819624,74.8 L 256.0061302397645,79.2 L 254.6562031577567,83.6 L 259.0,93" style="animation-delay: 1.4179509100827832s;"/>
+    <path class="lightning" d="M 259.0,61 L 255.02823141202202,70.4 L 260.8410621778382,74.8 L 255.05579501553268,79.2 L 256.200914017341,83.6 L 259.0,93" style="animation-delay: 0.29817800281435813s;"/>
     <rect class="day fire-white" x="248" y="92" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 259.0,87 L 258.98231192545245,96.4 L 261.48709313875423,100.8 L 256.25279713788393,105.2 L 261.94866638967335,109.6 L 259.0,119" style="animation-delay: 1.087674977191656s;"/>
-    <rect class="day fire-white" x="248" y="118" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 259.0,113 L 256.81358376061337,122.4 L 262.5061404051795,126.8 L 262.6379418061875,131.2 L 257.0224777957335,135.6 L 259.0,145" style="animation-delay: 1.5154696253269184s;"/>
-    <rect class="day fire-white" x="248" y="144" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 259.0,139 L 257.90017671876046,148.4 L 253.79180880507855,152.8 L 255.30892184733784,157.2 L 262.5436142612039,161.6 L 259.0,171" style="animation-delay: 1.5821359565708768s;"/>
-    <rect class="day fire-white" x="248" y="170" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 259.0,165 L 261.96202919076853,174.4 L 262.906711666405,178.8 L 261.9592894885561,183.2 L 256.8737574818484,187.6 L 259.0,197" style="animation-delay: 0.9300535146120328s;"/>
+    <path class="lightning" d="M 259.0,87 L 255.85042331533086,96.4 L 262.109089185814,100.8 L 258.67500153490255,105.2 L 260.5937468341794,109.6 L 259.0,119" style="animation-delay: 0.8798981033768567s;"/>
+    <rect class="day fire-red" x="248" y="118" width="22" height="22" fill="url(#fireGradientRed)"/>
     <rect class="day fire-white" x="274" y="66" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 285.0,61 L 287.91793768552645,70.4 L 288.75528951657805,74.8 L 283.909829623541,79.2 L 282.0647342080532,83.6 L 285.0,93" style="animation-delay: 0.8690181566006556s;"/>
-    <rect class="day fire-white" x="274" y="92" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 285.0,87 L 288.1809599614871,96.4 L 288.20895421906755,100.8 L 286.6818781744934,105.2 L 287.58185007728014,109.6 L 285.0,119" style="animation-delay: 0.8196941850994681s;"/>
-    <rect class="day fire-red" x="274" y="118" width="22" height="22" fill="url(#fireGradientRed)"/>
-    <rect class="day fire-white" x="300" y="66" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 311.0,61 L 313.07634882934803,70.4 L 306.7658845821282,74.8 L 310.2141625967951,79.2 L 307.1082806681558,83.6 L 311.0,93" style="animation-delay: 0.031331609286060935s;"/>
-    <rect class="day fire-red" x="326" y="66" width="22" height="22" fill="url(#fireGradientRed)"/>
+    <path class="lightning" d="M 285.0,61 L 282.46818222246554,70.4 L 287.6238251362902,74.8 L 281.35593154638747,79.2 L 285.3462838330025,83.6 L 285.0,93" style="animation-delay: 1.8913888361558526s;"/>
+    <rect class="day fire-red" x="300" y="66" width="22" height="22" fill="url(#fireGradientRed)"/>
+    <rect class="day fire-white" x="300" y="92" width="22" height="22" fill="url(#fireGradientWhite)"/>
+    <path class="lightning" d="M 311.0,87 L 307.7097454407725,96.4 L 306.76484449123507,100.8 L 310.46108769184184,105.2 L 307.90100981442896,109.6 L 311.0,119" style="animation-delay: 0.23997644547922348s;"/>
+    <rect class="day fire-red" x="300" y="118" width="22" height="22" fill="url(#fireGradientRed)"/>
+    <rect class="day fire-white" x="300" y="144" width="22" height="22" fill="url(#fireGradientWhite)"/>
+    <path class="lightning" d="M 311.0,139 L 312.29006276349384,148.4 L 310.8035011600477,152.8 L 313.2902445462492,157.2 L 313.5901689726339,161.6 L 311.0,171" style="animation-delay: 0.3856484494431882s;"/>
+    <rect class="day fire-white" x="300" y="170" width="22" height="22" fill="url(#fireGradientWhite)"/>
+    <path class="lightning" d="M 311.0,165 L 311.299270788798,174.4 L 316.97630120672136,178.8 L 309.4660836129317,183.2 L 310.95010024644614,187.6 L 311.0,197" style="animation-delay: 0.5230235871392594s;"/>
+    <rect class="day fire-white" x="326" y="66" width="22" height="22" fill="url(#fireGradientWhite)"/>
+    <path class="lightning" d="M 337.0,61 L 333.31429560427796,70.4 L 338.15637122256015,74.8 L 339.4699155241085,79.2 L 335.8558132903243,83.6 L 337.0,93" style="animation-delay: 1.9132612404227234s;"/>
     <rect class="day fire-white" x="326" y="92" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 337.0,87 L 337.55590990369757,96.4 L 341.9529111181218,100.8 L 333.05839484517645,105.2 L 334.75180475317285,109.6 L 337.0,119" style="animation-delay: 0.7809121407907773s;"/>
-    <rect class="day fire-red" x="326" y="118" width="22" height="22" fill="url(#fireGradientRed)"/>
-    <rect class="day fire-white" x="326" y="144" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 337.0,139 L 337.08174342946404,148.4 L 342.9578844866181,152.8 L 335.52050399803176,157.2 L 335.53567299172965,161.6 L 337.0,171" style="animation-delay: 0.950594488032332s;"/>
+    <path class="lightning" d="M 337.0,87 L 333.6569837331341,96.4 L 342.9308753942355,100.8 L 334.2820541326554,105.2 L 335.0064507968122,109.6 L 337.0,119" style="animation-delay: 1.5871152708291087s;"/>
     <rect class="day fire-white" x="326" y="170" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 337.0,165 L 336.7902009276005,174.4 L 337.38151425461757,178.8 L 335.5522945302649,183.2 L 339.5482747696409,187.6 L 337.0,197" style="animation-delay: 0.31462504323935825s;"/>
+    <path class="lightning" d="M 337.0,165 L 339.6940936098052,174.4 L 340.5700510284636,178.8 L 333.94552223636464,183.2 L 338.2643943409496,187.6 L 337.0,197" style="animation-delay: 0.933956041524141s;"/>
+    <rect class="day fire-white" x="326" y="196" width="22" height="22" fill="url(#fireGradientWhite)"/>
+    <path class="lightning" d="M 337.0,191 L 339.6156448786604,200.4 L 332.0209813628733,204.8 L 339.07899184685,209.2 L 339.22546711008124,213.6 L 337.0,223" style="animation-delay: 0.2450895924692873s;"/>
     <rect class="day fire-white" x="352" y="66" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 363.0,61 L 360.23277543792057,70.4 L 361.7310171757573,74.8 L 365.9810668531324,79.2 L 360.07252592293185,83.6 L 363.0,93" style="animation-delay: 0.8568766005788377s;"/>
+    <path class="lightning" d="M 363.0,61 L 365.2089398903882,70.4 L 367.3304602762322,74.8 L 361.878209730956,79.2 L 363.18031856166306,83.6 L 363.0,93" style="animation-delay: 0.41991247826053346s;"/>
     <rect class="day fire-white" x="352" y="92" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 363.0,87 L 362.96279775533,96.4 L 359.9889621912739,100.8 L 360.23115591225667,105.2 L 363.45982700523456,109.6 L 363.0,119" style="animation-delay: 1.0888004335722041s;"/>
+    <path class="lightning" d="M 363.0,87 L 361.24753127798266,96.4 L 363.4056971435158,100.8 L 365.7962544647919,105.2 L 367.5796181800035,109.6 L 363.0,119" style="animation-delay: 1.346239013455825s;"/>
+    <rect class="day fire-white" x="352" y="118" width="22" height="22" fill="url(#fireGradientWhite)"/>
+    <path class="lightning" d="M 363.0,113 L 359.6221325892374,122.4 L 364.02165388290456,126.8 L 366.4735779852087,131.2 L 359.9238872973986,135.6 L 363.0,145" style="animation-delay: 0.6210581865184712s;"/>
     <rect class="day fire-white" x="352" y="170" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 363.0,165 L 361.39944185178985,174.4 L 359.33311322721823,178.8 L 364.5844129174493,183.2 L 363.37922464564707,187.6 L 363.0,197" style="animation-delay: 0.43868153478496796s;"/>
+    <path class="lightning" d="M 363.0,165 L 363.10515836479726,174.4 L 357.00252932120435,178.8 L 365.9655226030333,183.2 L 367.32588307820953,187.6 L 363.0,197" style="animation-delay: 0.37717173428507533s;"/>
     <rect class="day fire-white" x="352" y="196" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 363.0,191 L 362.26709827640644,200.4 L 365.9111491709258,204.8 L 359.1262139203844,209.2 L 364.29184598687374,213.6 L 363.0,223" style="animation-delay: 1.722680567811203s;"/>
+    <path class="lightning" d="M 363.0,191 L 361.4931692294413,200.4 L 362.1958932054242,204.8 L 362.35473201069,209.2 L 360.1689341299864,213.6 L 363.0,223" style="animation-delay: 0.6796394825715766s;"/>
+    <rect class="day fire-white" x="378" y="40" width="22" height="22" fill="url(#fireGradientWhite)"/>
+    <path class="lightning" d="M 389.0,35 L 386.0706091349925,44.4 L 383.66355060500797,48.8 L 385.30424145156275,53.2 L 384.506914306218,57.6 L 389.0,67" style="animation-delay: 0.8708044185444652s;"/>
     <rect class="day fire-white" x="378" y="66" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 389.0,61 L 386.03383384197,70.4 L 387.536106672436,74.8 L 391.18361987924476,79.2 L 389.37625502095244,83.6 L 389.0,93" style="animation-delay: 1.9194442782895453s;"/>
-    <rect class="day fire-white" x="378" y="92" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 389.0,87 L 391.922204893395,96.4 L 389.9646702063434,100.8 L 388.6560483441066,105.2 L 384.20081738451086,109.6 L 389.0,119" style="animation-delay: 0.25789620819797165s;"/>
+    <path class="lightning" d="M 389.0,61 L 389.81738300975354,70.4 L 387.20678275847854,74.8 L 390.17462750400836,79.2 L 386.54310757244235,83.6 L 389.0,93" style="animation-delay: 1.758408265089405s;"/>
+    <rect class="day fire-red" x="378" y="92" width="22" height="22" fill="url(#fireGradientRed)"/>
     <rect class="day fire-white" x="378" y="118" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 389.0,113 L 390.434149000094,122.4 L 386.1392281660377,126.8 L 389.05306842956145,131.2 L 387.4243923973173,135.6 L 389.0,145" style="animation-delay: 1.1633371448471663s;"/>
+    <path class="lightning" d="M 389.0,113 L 386.32186865586436,122.4 L 384.3250086941402,126.8 L 388.2260789877982,131.2 L 385.23737306742674,135.6 L 389.0,145" style="animation-delay: 0.9488006008473258s;"/>
+    <rect class="day fire-white" x="378" y="144" width="22" height="22" fill="url(#fireGradientWhite)"/>
+    <path class="lightning" d="M 389.0,139 L 391.12638431261405,148.4 L 386.15218577497444,152.8 L 387.768262059993,157.2 L 390.99733325227606,161.6 L 389.0,171" style="animation-delay: 0.7949862542988073s;"/>
     <rect class="day fire-white" x="378" y="170" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 389.0,165 L 391.2674893322,174.4 L 394.85246899411027,178.8 L 390.5304835604219,183.2 L 386.1307813835293,187.6 L 389.0,197" style="animation-delay: 0.3078930496274519s;"/>
-    <rect class="day fire-white" x="378" y="196" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 389.0,191 L 390.9904985254299,200.4 L 391.03494479668603,204.8 L 385.598045699045,209.2 L 385.6179335254137,213.6 L 389.0,223" style="animation-delay: 0.5997226802543245s;"/>
-    <rect class="day fire-white" x="404" y="40" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 415.0,35 L 411.1731656558101,44.4 L 411.1046960439987,48.8 L 411.1003068487103,53.2 L 419.53051105660813,57.6 L 415.0,67" style="animation-delay: 1.264218837401583s;"/>
-    <rect class="day fire-white" x="404" y="66" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 415.0,61 L 415.0833844650971,70.4 L 420.2634278699278,74.8 L 418.0572827667452,79.2 L 415.89805034128216,83.6 L 415.0,93" style="animation-delay: 1.0010070527080481s;"/>
-    <rect class="day fire-red" x="404" y="92" width="22" height="22" fill="url(#fireGradientRed)"/>
-    <rect class="day fire-white" x="404" y="118" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 415.0,113 L 414.99588864516,122.4 L 420.588684950988,126.8 L 412.8594356409008,131.2 L 414.5692324553858,135.6 L 415.0,145" style="animation-delay: 0.07997273730381282s;"/>
-    <rect class="day fire-white" x="404" y="144" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 415.0,139 L 417.4401490031586,148.4 L 413.5513160540211,152.8 L 414.5890028375994,157.2 L 417.1603647437258,161.6 L 415.0,171" style="animation-delay: 1.3821858382162986s;"/>
-    <rect class="day fire-white" x="404" y="170" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 415.0,165 L 411.1844524274712,174.4 L 409.92503428705584,178.8 L 414.1313195847627,183.2 L 419.3715863735471,187.6 L 415.0,197" style="animation-delay: 1.9311483499454916s;"/>
-    <rect class="day fire-white" x="430" y="92" width="22" height="22" fill="url(#fireGradientWhite)"/>
-    <path class="lightning" d="M 441.0,87 L 437.58169081119513,96.4 L 435.293382116461,100.8 L 437.43202999205755,105.2 L 445.9663166270785,109.6 L 441.0,119" style="animation-delay: 1.4370732272425821s;"/>
-    <rect class="day fire-red" x="456" y="92" width="22" height="22" fill="url(#fireGradientRed)"/>
+    <path class="lightning" d="M 389.0,165 L 389.80181535174836,174.4 L 391.0696563840976,178.8 L 391.56018749151553,183.2 L 389.8103861276869,187.6 L 389.0,197" style="animation-delay: 1.2188126186581596s;"/>
+    <rect class="day fire-white" x="404" y="92" width="22" height="22" fill="url(#fireGradientWhite)"/>
+    <path class="lightning" d="M 415.0,87 L 414.4293618771703,96.4 L 416.0574293729001,100.8 L 418.81827715245805,105.2 L 414.34510180849503,109.6 L 415.0,119" style="animation-delay: 0.5796251280601703s;"/>
+    <rect class="day fire-red" x="430" y="92" width="22" height="22" fill="url(#fireGradientRed)"/>
+    <rect class="day fire-red" x="638" y="196" width="22" height="22" fill="url(#fireGradientRed)"/>
 
     <defs>
         <!-- Gradiente Fogo Vermelho -->
